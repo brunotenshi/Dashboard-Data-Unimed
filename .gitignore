@@ -1,0 +1,15 @@
+node_modules/
+.vercel/
+dist/
+coverage/
+
+# NEVER commit secrets — OWASP A07/A05 compliance
+.env
+.env.local
+.env.*.local
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
+*.log
